@@ -19,7 +19,7 @@ disorder classification, including:
 - Support Vector Machine (SVM)
 - Decision Tree
 - Random Forest
-- Artificial Neural Network (ANN)
+
 
 ## Techniques Used
 
